@@ -15,8 +15,8 @@
 2) 모니터링 대상 클라이언트의 collectd.conf 파일에서 networks 섹션을 다음과 같이 중앙 모니터링 서버의 IP로 입력해 줍니다.
 ````
 <Plugin network>
-#       # client setup:
-        Server "106.254.251.74" "25826"
+#       # client setup: 000.000.000.000 -> server ip
+        Server "000.000.000.000" "25826"
 </Plugin>
 ````
 
