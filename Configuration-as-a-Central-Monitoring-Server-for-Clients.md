@@ -19,3 +19,5 @@
 ````
 
 서버와 클라이언트에서 docker-compose 를 이용하여 패키지를 재실행하면 중앙의 모니터링 서버에서 각각의 서버를 모니터링 할 수 있습니다.
+
+(!)[HamoniKR-Mon](https://github.com/ivsteam/ivsteam.github.io/blob/master/img/server_client.png)
