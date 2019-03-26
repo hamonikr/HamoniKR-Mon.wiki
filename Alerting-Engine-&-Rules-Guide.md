@@ -1,4 +1,3 @@
-# 알림설정
 ## 1. grafana.ini 설정 변경(gmail smtp 예시)
 ```
 [smtp]
